@@ -1,0 +1,42 @@
+%YAML 1.2
+---
+lang: en-US
+
+type: structure
+
+uri: https://genogramai.com/schemas/gedcom/v1/group
+
+extension tags:
+  - _OGN_GROUP
+
+specification:
+  - Genogram group
+  - |
+    A record for a set of individuals that a genogram outlines together. The payload is an
+    Open Genogram Notation id: annotation-household (people who live together),
+    annotation-temporary-household (a temporary living arrangement such as a foster placement) or
+    annotation-emotional-triangle (three people caught in one emotional pattern, a Bowen triangle,
+    which has exactly 3 members). _OGN_MEMBER points to each member. An optional DATE substructure
+    (a DatePeriod such as FROM 1990 TO 1998) gives when the group existed, and NOTE gives its label.
+
+label: 'Genogram group'
+
+payload: http://www.w3.org/2001/XMLSchema#string
+
+substructures:
+  "https://genogramai.com/schemas/gedcom/v1/member": "{1:M}"
+  "https://gedcom.io/terms/v7/DATE": "{0:1}"
+  "https://gedcom.io/terms/v7/NOTE": "{0:M}"
+
+superstructures: {}
+
+documentation:
+  - https://github.com/GenogramAI/open-genogram-notation/blob/main/docs/gedcom-crosswalk.md
+
+change controller: GenogramAI (https://genogramai.com)
+
+used by:
+  - Open Genogram Notation (genogram-notation)
+
+contact: support@genogramai.com
+...

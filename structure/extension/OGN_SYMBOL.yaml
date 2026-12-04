@@ -1,0 +1,53 @@
+%YAML 1.2
+---
+lang: en-US
+
+type: structure
+
+uri: https://genogramai.com/schemas/gedcom/v1/symbol
+
+extension tags:
+  - _OGN_SYMBOL
+
+specification:
+  - Genogram symbol
+  - |
+    The stable id of an Open Genogram Notation 1.0 symbol (https://genogramai.com/notation/v1)
+    that says how the superstructure is drawn on a genogram, for example person-trans-male,
+    status-miscarriage, relationship-cohabitation, child-foster, twins-identical, emotional-close,
+    heritage-dots or religion-catholic. The full list of ids is the symbol dataset at
+    https://genogramai.com/genogram-symbols.json. Each id belongs to exactly one category, so an
+    individual may carry several of these structures (for example its person symbol, its life
+    status and marker-index-person) without ambiguity.
+
+    The id only adds drawing detail. Where a standard structure states the same fact (SEX, DEAT,
+    MARR, DIV, ANUL, ENGA, PEDI, ADOP, ASSO.ROLE), the standard structure takes priority and an
+    application that changes it should update or drop this structure.
+
+label: 'Genogram symbol'
+
+payload: http://www.w3.org/2001/XMLSchema#string
+
+substructures: {}
+
+superstructures:
+  "https://gedcom.io/terms/v7/record-INDI": "{0:M}"
+  "https://gedcom.io/terms/v7/record-FAM": "{0:1}"
+  "https://gedcom.io/terms/v7/INDI-FAMC": "{0:1}"
+  "https://gedcom.io/terms/v7/ASSO": "{0:1}"
+  "https://gedcom.io/terms/v7/NATI": "{0:1}"
+  "https://gedcom.io/terms/v7/INDI-RELI": "{0:1}"
+  "https://gedcom.io/terms/v7/EDUC": "{0:1}"
+  "https://gedcom.io/terms/v7/CAST": "{0:1}"
+  "https://gedcom.io/terms/v7/IMMI": "{0:1}"
+
+documentation:
+  - https://github.com/GenogramAI/open-genogram-notation/blob/main/docs/gedcom-crosswalk.md
+
+change controller: GenogramAI (https://genogramai.com)
+
+used by:
+  - Open Genogram Notation (genogram-notation)
+
+contact: support@genogramai.com
+...

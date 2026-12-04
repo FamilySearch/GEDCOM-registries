@@ -1,0 +1,44 @@
+%YAML 1.2
+---
+lang: en-US
+
+type: structure
+
+uri: https://genogramai.com/schemas/gedcom/v1/condition
+
+extension tags:
+  - _OGN_COND
+
+specification:
+  - Health condition
+  - |
+    A health condition of the individual as recorded on a genogram. The payload is an Open
+    Genogram Notation medical category id (medical-heart, medical-cancer, medical-diabetes,
+    medical-mental-health, medical-substance, medical-alcohol, medical-depression and so on; see
+    https://genogramai.com/genogram-symbols.json). A NOTE substructure gives the condition as
+    written (for example "Type 2 diabetes"). _OGN_CSTAT gives its status.
+
+    Health data is sensitive. Applications should let users leave this structure out when they
+    export, and should consider RESN CONFIDENTIAL on the individual record.
+
+label: 'Health condition'
+
+payload: http://www.w3.org/2001/XMLSchema#string
+
+substructures:
+  "https://gedcom.io/terms/v7/NOTE": "{0:M}"
+  "https://genogramai.com/schemas/gedcom/v1/condition-status": "{0:1}"
+
+superstructures:
+  "https://gedcom.io/terms/v7/record-INDI": "{0:M}"
+
+documentation:
+  - https://github.com/GenogramAI/open-genogram-notation/blob/main/docs/gedcom-crosswalk.md
+
+change controller: GenogramAI (https://genogramai.com)
+
+used by:
+  - Open Genogram Notation (genogram-notation)
+
+contact: support@genogramai.com
+...

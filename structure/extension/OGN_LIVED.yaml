@@ -1,0 +1,37 @@
+%YAML 1.2
+---
+lang: en-US
+
+type: structure
+
+uri: https://genogramai.com/schemas/gedcom/v1/lived-with
+
+extension tags:
+  - _OGN_LIVED
+
+specification:
+  - Lived with
+  - |
+    A period during which the child lived with the family pointed to by the superstructure,
+    as a DatePeriod (for example FROM 1985 TO 1992). Repeated for separate periods. This records
+    residence, not the legal or biological link, which PEDI and ADOP describe.
+
+label: 'Lived with'
+
+payload: https://gedcom.io/terms/v7/type-Date#period
+
+substructures: {}
+
+superstructures:
+  "https://gedcom.io/terms/v7/INDI-FAMC": "{0:M}"
+
+documentation:
+  - https://github.com/GenogramAI/open-genogram-notation/blob/main/docs/gedcom-crosswalk.md
+
+change controller: GenogramAI (https://genogramai.com)
+
+used by:
+  - Open Genogram Notation (genogram-notation)
+
+contact: support@genogramai.com
+...
