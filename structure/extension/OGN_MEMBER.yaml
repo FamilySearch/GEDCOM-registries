@@ -1,0 +1,34 @@
+%YAML 1.2
+---
+lang: en-US
+
+type: structure
+
+uri: https://genogramai.com/schemas/gedcom/v1/member
+
+extension tags:
+  - _OGN_MEMBER
+
+specification:
+  - Group member
+  - An individual who belongs to the group of the superstructure.
+
+label: 'Group member'
+
+payload: "@<https://gedcom.io/terms/v7/record-INDI>@"
+
+substructures: {}
+
+superstructures:
+  "https://genogramai.com/schemas/gedcom/v1/group": "{1:M}"
+
+documentation:
+  - https://github.com/GenogramAI/open-genogram-notation/blob/main/docs/gedcom-crosswalk.md
+
+change controller: GenogramAI (https://genogramai.com)
+
+used by:
+  - Open Genogram Notation (genogram-notation)
+
+contact: support@genogramai.com
+...

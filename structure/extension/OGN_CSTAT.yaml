@@ -1,0 +1,36 @@
+%YAML 1.2
+---
+lang: en-US
+
+type: structure
+
+uri: https://genogramai.com/schemas/gedcom/v1/condition-status
+
+extension tags:
+  - _OGN_CSTAT
+
+specification:
+  - Health condition status
+  - |
+    The status of a health condition: active (the default when this structure is absent),
+    recovery (in recovery or remission) or suspected (suspected but not diagnosed).
+
+label: 'Health condition status'
+
+payload: http://www.w3.org/2001/XMLSchema#string
+
+substructures: {}
+
+superstructures:
+  "https://genogramai.com/schemas/gedcom/v1/condition": "{0:1}"
+
+documentation:
+  - https://github.com/GenogramAI/open-genogram-notation/blob/main/docs/gedcom-crosswalk.md
+
+change controller: GenogramAI (https://genogramai.com)
+
+used by:
+  - Open Genogram Notation (genogram-notation)
+
+contact: support@genogramai.com
+...
