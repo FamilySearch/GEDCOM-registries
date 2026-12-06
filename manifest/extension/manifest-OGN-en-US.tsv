@@ -1,7 +1,7 @@
 tag	used_by	language	yaml_path
-_OGN_COND	Open Genogram Notation (genogram-notation)	en-US	structure/extension/OGN_COND.yaml
-_OGN_CSTAT	Open Genogram Notation (genogram-notation)	en-US	structure/extension/OGN_CSTAT.yaml
-_OGN_GROUP	Open Genogram Notation (genogram-notation)	en-US	structure/extension/OGN_GROUP.yaml
-_OGN_LIVED	Open Genogram Notation (genogram-notation)	en-US	structure/extension/OGN_LIVED.yaml
-_OGN_MEMBER	Open Genogram Notation (genogram-notation)	en-US	structure/extension/OGN_MEMBER.yaml
-_OGN_SYMBOL	Open Genogram Notation (genogram-notation)	en-US	structure/extension/OGN_SYMBOL.yaml
+_OGN_COND	https://github.com/GenogramAI/open-genogram-notation	en-US	structure/extension/OGN_COND.yaml
+_OGN_CSTAT	https://github.com/GenogramAI/open-genogram-notation	en-US	structure/extension/OGN_CSTAT.yaml
+_OGN_GROUP	https://github.com/GenogramAI/open-genogram-notation	en-US	structure/extension/OGN_GROUP.yaml
+_OGN_LIVED	https://github.com/GenogramAI/open-genogram-notation	en-US	structure/extension/OGN_LIVED.yaml
+_OGN_MEMBER	https://github.com/GenogramAI/open-genogram-notation	en-US	structure/extension/OGN_MEMBER.yaml
+_OGN_SYMBOL	https://github.com/GenogramAI/open-genogram-notation	en-US	structure/extension/OGN_SYMBOL.yaml

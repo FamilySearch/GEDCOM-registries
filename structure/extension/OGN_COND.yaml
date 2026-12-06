@@ -38,7 +38,7 @@ documentation:
 change controller: GenogramAI (https://genogramai.com)
 
 used by:
-  - Open Genogram Notation (genogram-notation)
+  - https://github.com/GenogramAI/open-genogram-notation
 
 contact: support@genogramai.com
 ...
