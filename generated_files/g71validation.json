@@ -107,6 +107,9 @@
     "https://gedcom.io/terms/v7.1/ALIA": {
       "en-US": "Alias"
     },
+    "https://gedcom.io/terms/v7.1/ALIA-KIND": {
+      "en-US": "Alias kind"
+    },
     "https://gedcom.io/terms/v7.1/ANCI": {
       "en-US": "Ancestor interest"
     },
@@ -852,6 +855,10 @@
       "to": "https://gedcom.io/terms/v7.1/record-INDI",
       "type": "pointer"
     },
+    "https://gedcom.io/terms/v7.1/ALIA-KIND": {
+      "set": "https://gedcom.io/terms/v7.1/enumset-ALIA-KIND",
+      "type": "https://gedcom.io/terms/v7/type-Enum"
+    },
     "https://gedcom.io/terms/v7.1/ANCI": {
       "to": "https://gedcom.io/terms/v7.1/record-SUBM",
       "type": "pointer"
@@ -1433,6 +1440,12 @@
     }
   },
   "set": {
+    "https://gedcom.io/terms/v7.1/enumset-ALIA-KIND": {
+      "OTHER": "https://gedcom.io/terms/v7/enum-OTHER",
+      "PERSONA": "https://gedcom.io/terms/v7.1/enum-PERSONA",
+      "POSSIBLE": "https://gedcom.io/terms/v7.1/enum-POSSIBLE",
+      "SPLIT": "https://gedcom.io/terms/v7.1/enum-SPLIT"
+    },
     "https://gedcom.io/terms/v7.1/enumset-BIRT-KIND": {
       "BORN_DEAD": "https://gedcom.io/terms/v7.1/enum-BORN_DEAD",
       "BORN_LIVE": "https://gedcom.io/terms/v7.1/enum-BORN_LIVE"
@@ -1750,6 +1763,10 @@
       }
     },
     "https://gedcom.io/terms/v7.1/ALIA": {
+      "KIND": {
+        "cardinality": "{0:1}",
+        "type": "https://gedcom.io/terms/v7.1/ALIA-KIND"
+      },
       "PHRASE": {
         "cardinality": "{0:1}",
         "type": "https://gedcom.io/terms/v7/PHRASE"
@@ -2497,6 +2514,10 @@
       "PHRASE": {
         "cardinality": "{0:1}",
         "type": "https://gedcom.io/terms/v7/PHRASE"
+      },
+      "RESN": {
+        "cardinality": "{0:1}",
+        "type": "https://gedcom.io/terms/v7/RESN"
       },
       "SOUR": {
         "cardinality": "{0:M}",
@@ -10606,6 +10627,7 @@
     "https://gedcom.io/terms/v7.1/ADOP": "ADOP",
     "https://gedcom.io/terms/v7.1/ADOP-FAMC": "FAMC",
     "https://gedcom.io/terms/v7.1/ALIA": "ALIA",
+    "https://gedcom.io/terms/v7.1/ALIA-KIND": "KIND",
     "https://gedcom.io/terms/v7.1/ANCI": "ANCI",
     "https://gedcom.io/terms/v7.1/ANUL": "ANUL",
     "https://gedcom.io/terms/v7.1/ASSO": "ASSO",
@@ -10710,10 +10732,13 @@
     "https://gedcom.io/terms/v7.1/enum-EVEN": "EVEN",
     "https://gedcom.io/terms/v7.1/enum-FACT": "FACT",
     "https://gedcom.io/terms/v7.1/enum-NCHI": "NCHI",
+    "https://gedcom.io/terms/v7.1/enum-PERSONA": "PERSONA",
+    "https://gedcom.io/terms/v7.1/enum-POSSIBLE": "POSSIBLE",
     "https://gedcom.io/terms/v7.1/enum-REASONING": "REASONING",
     "https://gedcom.io/terms/v7.1/enum-RESEARCH": "RESEARCH",
     "https://gedcom.io/terms/v7.1/enum-RESI": "RESI",
     "https://gedcom.io/terms/v7.1/enum-SCOPE": "SCOPE",
+    "https://gedcom.io/terms/v7.1/enum-SPLIT": "SPLIT",
     "https://gedcom.io/terms/v7.1/enum-STORY": "STORY",
     "https://gedcom.io/terms/v7.1/enum-TODO": "TODO",
     "https://gedcom.io/terms/v7.1/ord-STAT": "STAT",
@@ -10922,6 +10947,12 @@
       "https://gedcom.io/terms/v7/cal-JULIAN": "JULIAN"
     },
     "enum": {
+      "https://gedcom.io/terms/v7.1/ALIA-KIND": {
+        "https://gedcom.io/terms/v7.1/enum-PERSONA": "PERSONA",
+        "https://gedcom.io/terms/v7.1/enum-POSSIBLE": "POSSIBLE",
+        "https://gedcom.io/terms/v7.1/enum-SPLIT": "SPLIT",
+        "https://gedcom.io/terms/v7/enum-OTHER": "OTHER"
+      },
       "https://gedcom.io/terms/v7.1/BIRT-KIND": {
         "https://gedcom.io/terms/v7.1/enum-BORN_DEAD": "BORN_DEAD",
         "https://gedcom.io/terms/v7.1/enum-BORN_LIVE": "BORN_LIVE"
@@ -11268,6 +11299,7 @@
         "https://gedcom.io/terms/v7/FAMC-ADOP": "ADOP"
       },
       "https://gedcom.io/terms/v7.1/ALIA": {
+        "https://gedcom.io/terms/v7.1/ALIA-KIND": "KIND",
         "https://gedcom.io/terms/v7/PHRASE": "PHRASE"
       },
       "https://gedcom.io/terms/v7.1/ANUL": {
@@ -11473,7 +11505,8 @@
       },
       "https://gedcom.io/terms/v7.1/CHIL": {
         "https://gedcom.io/terms/v7.1/SOUR": "SOUR",
-        "https://gedcom.io/terms/v7/PHRASE": "PHRASE"
+        "https://gedcom.io/terms/v7/PHRASE": "PHRASE",
+        "https://gedcom.io/terms/v7/RESN": "RESN"
       },
       "https://gedcom.io/terms/v7.1/CHR": {
         "https://gedcom.io/terms/v7.1/ASSO": "ASSO",
